@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <title>Yerçekimi Tersine | Gravity Flip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PHANTOM PROJECT</p>
+        <h1>YERÇEKİMİ <span>TERSİNE</span></h1>
+      </div>
+      <div class="scores">
+        <div><small>SKOR</small><strong id="score">0</strong></div>
+        <div><small>REKOR</small><strong id="high-score">0</strong></div>
+      </div>
+    </header>
+
+    <section class="stage-wrap" aria-label="Oyun alanı">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div class="overlay" id="overlay">
+        <p class="eyebrow">TEK TUŞ • SINIRSIZ REFLEKS</p>
+        <h2 id="overlay-title">YERÇEKİMİNİ<br><span>TERSİNE ÇEVİR</span></h2>
+        <p id="overlay-text">Başlamak için Space tuşuna veya ekrana dokun.</p>
+        <button id="start-button">OYUNA BAŞLA</button>
+      </div>
+    </section>
+    <footer>
+      <span>SPACE / ↑ / ↓</span>
+      <span>YA DA EKRANA DOKUN</span>
+      <span>R — YENİDEN BAŞLAT</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
